@@ -1,0 +1,358 @@
+
+:root {
+    --primary-color: #333;
+    --secondary-color: #4CAF50;
+    --background-color: #f4f4f4;
+    --section-background: #fff;
+    --text-color: #333;
+    --link-color: #4CAF50;
+    --hover-color: #45a049;
+    --footer-background: #333;
+    --footer-text-color: #f4f4f4;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.8em;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 0.2em;
+}
+
+h2 {
+    font-size: 2.2em;
+    text-align: center;
+    margin-top: 1.5em;
+    margin-bottom: 1.2em;
+    border-bottom: 2px solid var(--secondary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--hover-color);
+}
+
+/* Header/Hero Section */
+#hero {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+}
+
+#hero h1 {
+    color: #fff;
+    font-size: 4em;
+    margin-bottom: 0.1em;
+}
+
+#hero .subtitle {
+    font-size: 1.8em;
+    color: #ccc;
+    margin-bottom: 0.5em;
+}
+
+#hero .summary {
+    font-size: 1.1em;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #ddd;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--section-background);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--hover-color);
+}
+
+/* Sections */
+.section {
+    padding: 60px 0;
+    background-color: var(--section-background);
+}
+
+.section:nth-of-type(even) {
+    background-color: var(--background-color);
+}
+
+.section h2 {
+    margin-bottom: 40px;
+}
+
+/* Contact Section */
+#contact p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+#contact p strong {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+/* Education Section */
+.education-item {
+    background-color: var(--section-background);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--secondary-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.education-item h3 {
+    margin-bottom: 5px;
+    color: var(--primary-color);
+}
+
+.education-item p {
+    margin-bottom: 5px;
+    font-size: 1.05em;
+}
+
+/* Skills Section */
+.skills-category {
+    margin-bottom: 30px;
+}
+
+.skills-category h3 {
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+}
+
+.skills-category p {
+    font-size: 1.1em;
+}
+
+/* Projects Section */
+.project-item {
+    background-color: var(--section-background);
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.project-item p strong {
+    color: var(--primary-color);
+}
+
+.project-item ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+.project-item li {
+    margin-bottom: 10px;
+    font-size: 1.05em;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--footer-background);
+    color: var(--footer-text-color);
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: var(--footer-text-color);
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-contact {
+    margin-top: 20px;
+    font-size: 0.95em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer-contact p {
+    margin: 0;
+}
+
+.footer-contact a {
+    color: var(--footer-text-color);
+}
+
+.footer-contact a:hover {
+    color: var(--secondary-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    h3 {
+        font-size: 1.3em;
+    }
+
+    #hero h1 {
+        font-size: 3em;
+    }
+    #hero .subtitle {
+        font-size: 1.5em;
+    }
+    #hero .summary {
+        font-size: 1em;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    .nav-links li {
+        margin: 5px 0;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .project-item {
+        padding: 15px;
+    }
+
+    .footer-contact {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.6em;
+    }
+    h3 {
+        font-size: 1.2em;
+    }
+
+    #hero h1 {
+        font-size: 2.5em;
+    }
+    #hero .subtitle {
+        font-size: 1.3em;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    .navbar {
+        padding: 10px 0;
+    }
+
+    .nav-links a {
+        font-size: 1em;
+    }
+}
